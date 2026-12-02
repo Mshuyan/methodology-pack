@@ -1,0 +1,16 @@
+# Never commit private logs, retros, or environment state into the distributable pack
+private/
+incidents/
+retros/
+deployments.jsonl
+*.local.*
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
