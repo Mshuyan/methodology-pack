@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.0",
-  "updatedAt": "2026-12-01T00:00:00Z",
+  "packVersion": "1.0.1",
+  "updatedAt": "2026-12-03T19:03:21.555Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -151,5 +151,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "v1.0.0: Initial clean, de-businessed universal engineering methodology pack (12 core principles + 4 progressive-disclosure playbooks)."
+  "changelogSummary": "在 methodology-diagnosis 技能中补充“真实宿主运行时与容器边界预检”操作清单，防止凭开发态假设盲目修补。"
 }
