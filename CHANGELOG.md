@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-05
+
+### Changed
+- 在 methodology-verification 技能中新增“更新验收、环境隔离与远端调用止损”防线，覆盖更新后运行态日志核验、全局环境模拟前的安全不变量预检与远端连续超时快速熔断。
+- 在 methodology-collaboration 技能中新增“长会话与上下文恢复后的显式约束保真”清单，防止长工具链或压缩恢复后偏离用户显式交互约定。
+- 针对反复复现的盲目重试、表层验收、语言漂移与高风险测试沙箱失效问题，提出 4 项确定性钩子/脚本/CI 加固建议。
 ## [1.0.1] - 2026-12-04
 
 ### Changed

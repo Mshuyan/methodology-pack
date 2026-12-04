@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "updatedAt": "2026-12-03T19:03:21.555Z",
+  "packVersion": "1.0.2",
+  "updatedAt": "2026-12-04T19:03:38.741Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -151,5 +151,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-diagnosis 技能中补充“真实宿主运行时与容器边界预检”操作清单，防止凭开发态假设盲目修补。"
+  "changelogSummary": "在 methodology-verification 技能中新增“更新验收、环境隔离与远端调用止损”防线，覆盖更新后运行态日志核验、全局环境模拟前的安全不变量预检与远端连续超时快速熔断。"
 }
