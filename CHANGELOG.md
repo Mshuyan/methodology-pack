@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.3] - 2026-12-05
+
+### Changed
+- 在 methodology-collaboration 中新增“跨环境迁移全量清点与确定性比对”检查节，要求迁移切换前对全量配置键值与附属扩展目录树执行自动化逐项差异比对。
+- 在 methodology-architecture 中新增“批量机械改动与多代理并发拆分评估”检查节，明确小体量同构改动优先确定性批量处理、满足净收益门槛再并发拆分的工程标准。
+- 经第一手证据核验排除 P-COLL-01 覆写误报噪声，维持 CORE.md 全部 12 条核心原则稳定不变，并针对多会话反复出现的未验证完成声明提出确定性门禁钩子加固建议。
 ## [1.0.2] - 2026-12-05
 
 ### Changed

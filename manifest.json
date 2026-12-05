@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.2",
-  "updatedAt": "2026-12-04T19:03:38.741Z",
+  "packVersion": "1.0.3",
+  "updatedAt": "2026-12-05T03:08:57.193Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -151,5 +151,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-verification 技能中新增“更新验收、环境隔离与远端调用止损”防线，覆盖更新后运行态日志核验、全局环境模拟前的安全不变量预检与远端连续超时快速熔断。"
+  "changelogSummary": "在 methodology-collaboration 中新增“跨环境迁移全量清点与确定性比对”检查节，要求迁移切换前对全量配置键值与附属扩展目录树执行自动化逐项差异比对。"
 }
