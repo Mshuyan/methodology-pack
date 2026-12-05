@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.3",
-  "updatedAt": "2026-12-05T03:08:57.193Z",
+  "packVersion": "1.0.4",
+  "updatedAt": "2026-12-05T19:03:18.581Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -151,5 +151,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-collaboration 中新增“跨环境迁移全量清点与确定性比对”检查节，要求迁移切换前对全量配置键值与附属扩展目录树执行自动化逐项差异比对。"
+  "changelogSummary": "在 methodology-diagnosis 中新增“底层运行环境全链路核查与判别式证伪实验”检查节，要求新增绕行特性前先排查系统级拦截层并确保实验能区分备选假设。"
 }

@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4] - 2026-12-06
+
+### Changed
+- 在 methodology-diagnosis 中新增“底层运行环境全链路核查与判别式证伪实验”检查节，要求新增绕行特性前先排查系统级拦截层并确保实验能区分备选假设。
+- 在 methodology-architecture 中新增“存量状态升级与多运行模式边界核查”检查节，要求修改增量游标或窗口语义时同步校验带故障存量升级、实时增量与历史补算的一致性。
+- 将测试夹具空转与凭记忆重写门禁命令纳入孵化观察，并针对未验宣称、短窗高频试错与门禁复用输出 3 项确定性硬化建议。
 ## [1.0.3] - 2026-12-05
 
 ### Changed
